@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Daniel Mora, Astrid Polanco, Felipe Guzmán">
+    <title>Ejercicio 14: Calificaciones Académicas</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f9; margin: 0; }
+        main { max-width: 800px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .card:hover { transform: translateY(-2px); }
+        .aprobado { border-left: 5px solid #28a745; }
+        .reprobado { border-left: 5px solid #dc3545; background: #fff5f5; }
+        form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap; }
+        input { padding: 10px; border: 1px solid #ccc; border-radius: 4px; flex: 1; min-width: 120px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #0056b3; }
+        h1, h2, h3 { color: #333; }
+    </style>
+</head>
+<body>
+
+    <main id="app">
+        <header>
+            <h1>Sistema de Calificaciones Académicas</h1>
+        </header>
+
+        <!-- Formulario para Registrar Calificaciones -->
+        <section id="formulario">
+            <form id="formCalificacion">
+                <input type="text" id="inputNombre" placeholder="Nombre del estudiante" required>
+                <input type="number" id="inputNota" placeholder="Nota (0 a 5)" step="0.1" min="0" max="5" required>
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+
+        <!-- Sección para Estadísticas (Promedios y Filtros) -->
+        <section id="estadisticas"></section>
+
+        <!-- Sección para el Ranking -->
+        <section id="ranking"></section>
+    </main>
+
+    <script src="ejercicio14.js">
+       
+    </script>
+</body>
+</html>
